@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Map | Heritage Explorer</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- Leaflet CSS -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+ <link rel="icon" type="/image/png" href="images/ry-removebg-preview.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- ================= HEADER / NAVBAR ================= -->
+  <header class="site-header">
+    <nav class="navbar container">
+      <div class="logo">
+        <h2>Heritage Explorer</h2>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+
+        <!-- Dropdown -->
+        <li class="dropdown">
+          <a href="explore.html">Explore </a>
+          <ul class="dropdown-menu">
+            <li><a href="cape-coast.html">Cape Coast Castle</a></li>
+            <li><a href="larabanga.html">Larabanga Mosque</a></li>
+            <li><a href="nkrumah.html">Kwame Nkrumah Mausoleum</a></li>
+            <li><a href="park.html">Kakum National park</a></li>
+            <li><a href="waterfalls.html">Wli Waterfalls</a></li>
+          </ul>
+        </li>
+
+        <li><a href="trails.html">Trails</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="visit.html">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="navToggle">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </nav>
+  </header>
+
+
+
+<!-- ================= PAGE TITLE ================= -->
+<!-- <section class="page-title container">
+  <h1>Interactive Heritage Map</h1>
+  <p>Explore Ghana's most iconic historical and cultural landmarks across the country.</p>
+</section>
+<div class="map-layout">
+
+
+  <div class="map-sidebar">
+    <input type="text" id="searchBox" placeholder="Search heritage sites..." />
+
+    <ul id="locationList"></ul>
+  </div>
+
+  
+  <div class="map-wrapper">
+  
+  </div>
+
+</div>
+<section class="map-section">
+  <h2 class="map-title">Explore Historic Sites</h2>
+  <div id="map"></div>
+</section> -->
+
+<section class="map-section">
+  <h2 class="map-title">Explore Historic Sites</h2>
+
+  <div class="map-layout">
+
+    <!-- Sidebar -->
+    <div class="map-sidebar">
+      <input type="text" id="searchBox" placeholder="Search heritage sites..." />
+      <ul id="locationList"></ul>
+    </div>
+
+    <!-- Map -->
+    <div class="map-wrapper">
+      <div id="map"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= LANDMARK QUICK LIST ================= -->
+<section class="map-cards container">
+
+  <div class="map-card">
+    <h3>Cape Coast Castle</h3>
+    <p>Central Region • Coastal Fort</p>
+  </div>
+
+  <div class="map-card">
+    <h3>Larabanga Mosque</h3>
+    <p>Savannah Region • Sacred Mosque</p>
+  </div>
+
+  <div class="map-card">
+    <h3>Kwame Nkrumah Mausoleum</h3>
+    <p>Greater Accra • National Monument</p>
+  </div>
+
+  <div class="map-card">
+    <h3>Kakum National Park</h3>
+    <p>Central Region • Rainforest Reserve</p>
+  </div>
+
+  <div class="map-card">
+    <h3>Wli Waterfalls</h3>
+    <p>Volta Region • Natural Wonder</p>
+  </div>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container footer-content">
+    <div class="footer-about">
+      <h3>Heritage Explorer</h3>
+      <p>Explore Ghana's landmarks, monuments, and cultural treasures in one immersive experience.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="trails.html">Trails</a></li>
+        <li><a href="articles.html">Articles</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: anastasiaamarteifio@gmail.com</p>
+      <p>Phone: +233 547 207 984</p>
+      <p>Follow us: 
+        <a  href="https://instagram.com/missannie_456" target="_blank">
+      @missannie_456">Instagram</a> | <a href="#">Facebook</a>
+      </p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Heritage Explorer. All rights reserved.</p>
+  </div>
+</footer>
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
